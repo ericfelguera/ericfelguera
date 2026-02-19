@@ -27,7 +27,7 @@ I specialize in creating **intelligent automation** that doesn't feel robotic: c
 - Smart pause logic with auto-resume
 - Audit logging for every interaction
 
-[📂 View Project](link) | [🎥 Demo Video](link-if-you-have)
+[📂 View Project](https://github.com/ericfelguera/n8n-whatsapp-ai-dental-setter) | [🎥 Demo Video SOON]
 
 ---
 
@@ -49,7 +49,7 @@ Automated pipeline that finds, enriches, and scores potential clients by locatio
 - Smart classification based on email patterns
 - Scalable: Processes 100+ locations per run
 
-[📂 View Project](link)
+[📂 View Project](https://github.com/ericfelguera/n8n-lead-gen-engine)
 
 ---
 
@@ -71,7 +71,7 @@ ELSE IF patient.telegram_id → Send via Telegram
 ELSE → Send via Email
 ```
 
-[📂 View Project](link)
+[📂 View Project](https://github.com/ericfelguera/n8n-omnichannel-appointment-reminders)
 
 ---
 
@@ -91,7 +91,7 @@ Scalable content creation pipeline with quality control.
 - Quality control must happen BEFORE final storage
 - Batch size matters for cost vs. speed trade-offs
 
-[📂 View Project](link)
+[📂 View Project](https://github.com/ericfelguera/n8n-seo-content-enricher)
 
 ---
 
@@ -107,7 +107,7 @@ Simple Q&A system over Harry Potter books (learning project).
 
 **Status:** Learning project, not production-grade. Built to understand RAG fundamentals before implementing pgvector solution in n8n chatbot.
 
-[📂 View Code](link)
+[📂 View Code](https://github.com/ericfelguera/python-rag-hogwarts-oracle)
 
 ---
 
@@ -152,9 +152,9 @@ I'm exploring the migration of complex agent logic from n8n to **FastAPI + LangG
 
 ## 📬 Let's Connect
 
-🔗 [LinkedIn](your-linkedin)  
-📧 [Email](your-email)  
-💼 Open to: Freelance contracts, technical partnerships, pilot programs for AI automation
+🔗 [LinkedIn](https://www.linkedin.com/in/eric-felguera/)  
+📧 [Email](mailto:eric.felguera@gmail.com)  
+💼 Open to: Freelance contracts, Company role, technical partnerships, pilot programs for AI automation
 
 ---
 
