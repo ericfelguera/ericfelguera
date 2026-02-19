@@ -19,7 +19,7 @@ I specialize in creating **intelligent automation** that doesn't feel robotic: c
 - Answers FAQs using RAG (PostgreSQL + pgvector)
 - Human-in-the-Loop: Staff can take over any conversation with zero collision
 
-**Tech Stack:** n8n, PostgreSQL + pgvector, Gemini 2.0 (function calling), Google Calendar API, EvolutionAPI (WhatsApp)
+**Tech Stack:** n8n, PostgreSQL + pgvector, ChatGPT 4.1 mini (function calling), Google Calendar API, EvolutionAPI (WhatsApp)
 
 **Architecture Highlights:**
 - Session management for concurrent conversations
